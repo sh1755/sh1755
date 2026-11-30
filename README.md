@@ -24,6 +24,7 @@ I am a **Robotics & AI researcher and lecturer** working on **human–robot inte
 | Project | What it demonstrates |
 | :--- | :--- |
 | **[G1-LLM-Humanoid-HRI-MuJoCo](https://github.com/sh1755/G1-LLM-Humanoid-HRI-MuJoCo)** | Language-guided, safety-validated interaction with a simulated Unitree G1 humanoid. **README available; full source upload pending.** |
+| **[Unitree Go2 – Quadruped Locomotion & HRI](https://github.com/sh1755/Unitree-Go2-Quadruped-Locomotion-HRI)** | Python and MuJoCo simulation, 12-actuator PD control, model-based gait control, closed-loop trajectory tracking, autonomous inspection, interactive dashboard and optional ROS 2 Humble integration. |
 | **[Franka MediaPipe Body Pose & Gesture Control](https://github.com/sh1755/Franka_MediaPipe_BodyPose_HandGesture_Control)** | Computer vision, gesture input, Franka Panda and ROS 2 control. |
 | **[Physics-Grounded Action Grammars](https://github.com/sh1755/PGAG-Robotic-Manipulation)** | Task-level robot manipulation, planning and execution architecture. |
 | **[ROS 2 Panda Pick-and-Place](https://github.com/sh1755/ROS2-Panda-Pick-and-Place)** | MoveIt 2, RViz, motion planning and grasp-scene demonstrations. |
